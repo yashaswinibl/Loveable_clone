@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.lovable_clone.entity;
+package com.loveable.clone.entity;
 
 import com.codingshuttle.projects.lovable_clone.enums.ProjectRole;
 

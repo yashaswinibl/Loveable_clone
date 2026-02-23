@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.lovable_clone.enums;
+package com.loveable.clone.enums;
 
 public enum PreviewStatus {
     CREATING, RUNNING, FAILED, TERMINATED

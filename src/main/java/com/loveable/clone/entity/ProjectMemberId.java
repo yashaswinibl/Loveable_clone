@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.lovable_clone.entity;
+package com.loveable.clone.entity;
 
 public class ProjectMemberId {
     Long projectId;

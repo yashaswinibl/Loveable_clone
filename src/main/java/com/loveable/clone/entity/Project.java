@@ -1,5 +1,4 @@
-package com.codingshuttle.projects.lovable_clone.entity;
-
+package com.loveable.clone.entity;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.Setter;
